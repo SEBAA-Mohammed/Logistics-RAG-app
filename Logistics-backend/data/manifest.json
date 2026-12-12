@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "id": "data_1",
+      "title": "Circulaire N° 6702/210 - Dispositions douanières de la loi de finances 2026",
+      "date": "2025-12-26",
+      "language": "fr",
+      "domain": ["customs", "taxation", "finance_law"],
+      "summary": "Circulaire de l'Administration des Douanes et Impôts Indirects présentant les dispositions douanières et fiscales de la loi de finances n° 50-25 pour l'année budgétaire 2026.",
+      "key_topics": ["droits de douane", "TVA", "TIC", "loi de finances 2026", "exonérations", "procédures douanières"]
+    },
+    {
+      "id": "data_2",
+      "title": "Code de commerce maritime (Version consolidée)",
+      "date": "2020-02-20",
+      "language": "fr",
+      "domain": ["maritime_law", "shipping", "transport"],
+      "summary": "Version consolidée du Code de commerce maritime marocain régissant la navigation, les navires, les obligations du capitaine, les connaissements, les avaries et le transport maritime.",
+      "key_topics": ["navire", "capitaine", "armateur", "connaissement", "affrètement", "avaries", "responsabilité"]
+    },
+    {
+      "id": "data_3",
+      "title": "Loi n° 71-18 relative à la police des ports",
+      "date": "2021-01-01",
+      "language": "fr",
+      "domain": ["port_regulation", "maritime_safety", "logistics"],
+      "summary": "Loi marocaine relative à la police des ports définissant les règles d'accès, de séjour, de manutention, de sécurité, de sûreté et les sanctions dans les ports.",
+      "key_topics": ["police des ports", "sécurité portuaire", "marchandises dangereuses", "capitainerie", "sanctions"]
+    },
+    {
+      "id": "data_4",
+      "title": "WTO Trade Facilitation Agreement: A Business Guide for Developing Countries",
+      "date": "2014-01-01",
+      "language": "en",
+      "domain": ["trade_facilitation", "customs", "wto"],
+      "summary": "International Trade Centre (ITC) business guide explaining the WTO Trade Facilitation Agreement provisions for developing countries, including advance rulings, pre-arrival processing, and border agency cooperation.",
+      "key_topics": ["advance rulings", "pre-arrival processing", "expedited shipments", "single window", "border cooperation", "customs transparency"]
+    },
+    {
+      "id": "data_5",
+      "title": "Accord sur la facilitation des échanges (OMC)",
+      "date": "2014-11-27",
+      "language": "fr",
+      "domain": ["trade_facilitation", "customs", "wto"],
+      "summary": "Texte officiel en français de l'Accord sur la facilitation des échanges de l'OMC (annexe au protocole portant amendement de l'Accord de Marrakech).",
+      "key_topics": ["décisions anticipées", "publication", "dédouanement", "guichet unique", "transit", "coopération douanière"]
+    }
+  ]
+}
