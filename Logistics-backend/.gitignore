@@ -27,7 +27,7 @@ ENV/
 
 # Generated vector database and local source documents
 data/chroma/
-data/raw/
+
 
 # Generated evaluation outputs (keep the test set)
 data/evaluation/results/
